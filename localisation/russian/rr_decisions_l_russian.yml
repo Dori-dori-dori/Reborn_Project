@@ -1,6 +1,17 @@
 ﻿l_russian:
   ###ЭКНА
   NYA_Decision_Emergency_Measures: "У нас появляется возможность успокоить население!"
+  NYA_decisions_crisis: "Кризис доверия"
+  NYA_decision_call_police: "Вызвать полицию"
+  NYA_decision_call_police_desc: "Развернуть правоохранительные силы в районах с наиболее активными протестами."
+  NYA_decision_police_force: "Разгонить протесты силой"
+  NYA_decision_police_force_desc: "Полиция применит принудительные меры для подавления беспорядков. Это может временно увеличить поддержку силовых действий, но ухудшит доверие населения."
+  NYA_decision_police_humanitarian: "Гуманный разгон протестов"
+  NYA_decision_police_humanitarian_desc: "Установить безопасные зоны, обеспечить переговорщиков и использовать минимально необходимое принуждение."
+  NYA_decision_police_propaganda: "Кампания для успокоения населения"
+  NYA_decision_police_propaganda_desc: "Запустить официальную информационную кампанию о мерах правительства и условиях урегулирования протеста."
+  NYA_decision_social_media: "Контрольные публикации в социальных сетях"
+  NYA_decision_social_media_desc: "Использовать официальные аккаунты и проверенные данные, чтобы противодействовать слухам и успокоить население."
   BLI_Decision_Fall_of_Empire_Timeout: "Падение империи"
 #  develop_hellpancake_tungsten_deposits: "Разработка месторождений вольфрама в Хеллпанкейке"
 #  develop_hellpancake_tungsten_deposits_desc: "Разработка месторождений вольфрама в Хеллпанкейке"
