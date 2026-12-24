@@ -14,17 +14,17 @@ citizen_problem = {
         days_remove = 15
         complete_effect = {
             add_popularity = {
-            				ideology = neutrality
-            				popularity = -0.15
-            			}
-            			add_popularity = {
-            				ideology = despotism
-            				popularity = 0.10
-            			}
-            			add_popularity = {
-            				ideology = fascism
-            				popularity = 0.05
-            			}
+            	ideology = neutrality
+            	popularity = -0.15
+            }
+            add_popularity = {
+            	ideology = despotism
+            	popularity = 0.10
+            }
+            add_popularity = {
+            	ideology = fascism
+            	popularity = 0.05
+            }
         }
     }
 
@@ -42,16 +42,16 @@ NYA_decisions_crisis = {
         }
         visible = {
             has_completed_focus = NYA_Call_the_Police
-            			NOT = {
-            				has_country_flag = NYA_police_called
-            			}
+            	NOT = {
+            		has_country_flag = NYA_police_called
+            	}
         }
         cost = 25
         days_remove = 15
         fire_only_once = yes
         complete_effect = {
             set_country_flag = NYA_police_called
-            			add_political_power = -25
+            	add_political_power = -25
         }
         remove_effect = {
             country_event = NYA_citizens.3
@@ -65,22 +65,22 @@ NYA_decisions_crisis = {
         }
         available = {
             is_subject = no
-            			has_completed_focus = NYA_Calm_Down_Population
+            	has_completed_focus = NYA_Calm_Down_Population
         }
         visible = {
             NOT = {
-            				has_country_flag = NYA_population_method_selected
-            			}
+            		has_country_flag = NYA_population_method_selected
+            	}
         }
         cost = 50
         days_remove = 30
         fire_only_once = yes
         complete_effect = {
             set_country_flag = NYA_population_method_selected
-            			set_country_flag = NYA_population_method_force
-            			add_stability = -0.05
-            			add_war_support = -0.05
-            			add_ideas = NYA_protest_people
+            set_country_flag = NYA_population_method_force
+            add_stability = -0.05
+            add_war_support = -0.05
+            add_ideas = NYA_protest_people
         }
         ai_will_do = {
             factor = 1
@@ -94,21 +94,21 @@ NYA_decisions_crisis = {
         }
         available = {
             is_subject = no
-            			has_completed_focus = NYA_Calm_Down_Population
+            	has_completed_focus = NYA_Calm_Down_Population
         }
         visible = {
             NOT = {
-            				has_country_flag = NYA_population_method_selected
-            			}
+            		has_country_flag = NYA_population_method_selected
+            	}
         }
         cost = 35
         days_remove = 30
         fire_only_once = yes
         complete_effect = {
             set_country_flag = NYA_population_method_selected
-            			set_country_flag = NYA_population_method_humanitarian
-            			add_stability = 0.05
-            			add_war_support = -0.02
+            set_country_flag = NYA_population_method_humanitarian
+            add_stability = 0.05
+            add_war_support = -0.02
         }
     }
 
@@ -119,21 +119,21 @@ NYA_decisions_crisis = {
         }
         available = {
             is_subject = no
-            			has_completed_focus = NYA_Calm_Down_Population
+            	has_completed_focus = NYA_Calm_Down_Population
         }
         visible = {
             NOT = {
-            				has_country_flag = NYA_population_method_selected
-            			}
+            		has_country_flag = NYA_population_method_selected
+            	}
         }
         cost = 30
         days_remove = 30
         fire_only_once = yes
         complete_effect = {
             set_country_flag = NYA_population_method_selected
-            			set_country_flag = NYA_population_method_propaganda
-            			add_political_power = 50
-            			add_stability = 0.03
+            set_country_flag = NYA_population_method_propaganda
+            add_political_power = 50
+            add_stability = 0.03
         }
     }
 
@@ -144,21 +144,21 @@ NYA_decisions_crisis = {
         }
         available = {
             is_subject = no
-            			has_completed_focus = NYA_Calm_Down_Population
+            has_completed_focus = NYA_Calm_Down_Population
         }
         visible = {
             NOT = {
-            				has_country_flag = NYA_population_method_selected
-            			}
+            		has_country_flag = NYA_population_method_selected
+            	}
         }
         cost = 25
         days_remove = 30
         fire_only_once = yes
         complete_effect = {
             set_country_flag = NYA_population_method_selected
-            			set_country_flag = NYA_population_method_social_media
-            			add_stability = 0.03
-            			add_war_support = -0.01
+            set_country_flag = NYA_population_method_social_media
+            add_stability = 0.03
+            add_war_support = -0.01
         }
     }
 
